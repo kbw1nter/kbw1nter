@@ -7,7 +7,7 @@
 
 <br />
 
-### `⊹ about me ﹒﹒`
+### ⊹ about me ﹒﹒
 Hi, I'm **Kananda**. I'm a Computer Science student focused on building web and software applications. I enjoy turning ideas into functional, well-structured systems—working across both the frontend and backend.
 - Currently studying **Computer Science** at UFPel
 - Focused on **Application Development** and scalable software
