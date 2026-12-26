@@ -1,11 +1,45 @@
-# 👩‍💻 Sobre Mim:
-💻 Sou estudante de Ciência da Computação na UFPel com foco em análise de dados e backend. Gosto de trabalhar com tecnologias como Java, Python, SQL e APIs e estou sempre em busca de projetos para aplicar e aprimorar meus conhecimentos.<br><br>🔍 Estou procurando colaborar em: Projetos inovadores e ambientes colaborativos onde eu possa aplicar minhas habilidades em análise de dados, bancos de dados e desenvolvimento de software.<br><br>🌱Atualmente, estou desenvolvendo minhas habilidades em:
-* **Ciência de Dados:** Aplicando Machine Learning e estatística para gerar insights a partir de dados.
-* **Backend:** Focando no desenvolvimento de sistemas robustos e na criação de APIs (REST) com Java, C e Python.
-* **Análise de Dados:** Usando R para modelagem estatística e ferramentas de BI (Tableau, BigQuery) para visualizações e consultas em SQL.
-### 📫 Contato
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kananda-winter) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kanandabw@gmail.com)
+<div align="center">
+  <!-- Troque o caminho abaixo pelo nome do seu arquivo GIF salvo no repositório -->
+  <img src="./kanandasgit.gif" alt="Kananda Y2K Glitter Banner" width="450" />
+  <br />
+  <sub>⋆ ˚｡⋆ Computer Science student @ UFPel ⋆ ˚｡⋆</sub>
+</div>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kbw1nter&theme=rose&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br />
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=flat&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat&logo=r&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat&logo=kotlin&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens)  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=flat&logo=swagger&logoColor=white)
+### `// about me`
+Hi, I'm **Kananda**. I'm a Computer Science student focused on building web and software applications. I enjoy turning ideas into functional, well-structured systems—working across both the frontend and backend.
+- Currently studying **Computer Science** at UFPel
+- Focused on **Application Development** and scalable software
+- Open to collaborating on interesting dev projects
+
+### `// tech stack`
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <br />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</p>
+
+### `// connect`
+<p>
+  <a href="https://linkedin.com/in/kananda-winter">
+    <img src="https://img.shields.io/badge/LinkedIn-D8B878?style=flat-square&logo=linkedin&logoColor=1a1a1a" alt="LinkedIn" />
+  </a>
+  <a href="mailto:kanandabw@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D8B878?style=flat-square&logo=gmail&logoColor=1a1a1a" alt="Email" />
+  </a>
+</p>
+
+### `// stats`
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=kbw1nter&background=0d1117&border=C4A472&stroke=D8B878&ring=D8B878&fire=D8B878&currStreakNum=F0E6D2&sideNums=F0E6D2&currStreakLabel=D8B878&sideLabels=D8B878&dates=C4A472" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <sub>✧･ﾟ: *✧･ﾟ:* thanks for visiting *:･ﾟ✧*:･ﾟ✧</sub>
+</div>
