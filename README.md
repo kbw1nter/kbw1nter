@@ -20,7 +20,6 @@ Hi, I'm **Kananda**. I'm a Computer Science student focused on building web and 
   <img src="https://img.shields.io/badge/CSS3-4A3B32?style=flat-square&logo=css3&logoColor=D8B878" alt="CSS3" />
   <img src="https://img.shields.io/badge/Java-4A3B32?style=flat-square&logo=openjdk&logoColor=D8B878" alt="Java" />
   <img src="https://img.shields.io/badge/C-4A3B32?style=flat-square&logo=c&logoColor=D8B878" alt="C" />
-  <br />
   <img src="https://img.shields.io/badge/MySQL-4A3B32?style=flat-square&logo=mysql&logoColor=D8B878" alt="MySQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-4A3B32?style=flat-square&logo=postgresql&logoColor=D8B878" alt="PostgreSQL" />
 </p>
